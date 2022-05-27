@@ -3,4 +3,4 @@ integrante:
 * breyner cifuentes 
 * valeria diosa
 
-descripción: su función seria para poder facilitar sus uso, meterle una moneda para que pueda salir su toalla higiénica eso seria ponerlo en los baños de las mujeres para que puede hacer mas fácil para cada una.  
+**Descripción:** su función seria para poder facilitar sus uso, meterle una moneda para que pueda salir su toalla higiénica eso seria ponerlo en los baños de las mujeres para que puede hacer mas fácil para cada una.  
